@@ -9,7 +9,9 @@ app = Flask(__name__)
 def generate_buzz():
     page = '<html><body><h1>'
     page += generator.generate_buzz()
-    page += '</h1></body></html>'
+    page += '</h1>'
+    page += "</br>Greetings from Casper </br>"
+    page += '</body></html>'
     return page
 
 
